@@ -1,0 +1,55 @@
+﻿
+
+@{
+    ViewBag.Title = "Реєстрація";
+    Layout = "_Layout";
+}
+
+<div class="container mt-5">
+    <h1 class="mb-4 text-center text-primary">Форма користувача</h1>
+    <form method="post" class="border p-4 rounded bg-light shadow-sm">
+        <div class="mb-3">
+            <label class="form-label">Ім’я користувача:</label>
+            <input type="text" name="username" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Пароль:</label>
+            <input type="password" name="password" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Вік:</label>
+            <input type="number" name="age" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Коментар:</label>
+            <textarea name="comment" class="form-control"></textarea>
+        </div>
+
+        <div class="form-check mb-3">
+            <input type="checkbox" name="isgrant" value="true" class="form-check-input" id="isgrant" />
+            <label class="form-check-label" for="isgrant">Отримує стипендію</label>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label d-block">Улюблений колір:</label>
+            <div class="form-check form-check-inline">
+                <input name="color" type="radio" value="red" class="form-check-input" id="colorRed" />
+                <label class="form-check-label" for="colorRed">Червоний</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input name="color" type="radio" value="blue" class="form-check-input" id="colorBlue" />
+                <label class="form-check-label" for="colorBlue">Синій</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input name="color" type="radio" value="green" class="form-check-input" id="colorGreen" />
+                <label class="form-check-label" for="colorGreen">Зелений</label>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Відправити</button>
+    </form>
+</div>
+

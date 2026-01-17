@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IT-Step - @ViewBag.Title</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<!-- Навігація -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="/Home/Index">IT-Step School</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="/Home/Index">Головна</a></li>
+                <li class="nav-item"><a class="nav-link" href="/Home/About">Про нас</a></li>
+                <li class="nav-item"><a class="nav-link" href="/Home/Products">Курси</a></li>
+                <li class="nav-item"><a class="nav-link" href="/Home/Registr">Реєстрація</a></li>
+                <li class="nav-item"><a class="nav-link" href="/Home/PageModel">People</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Контент -->
+<div class="container mt-4">
+    <h2 class="mb-4">@ViewBag.Title</h2>
+    <div class="card shadow-sm p-4">
+        @RenderBody()
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-light text-center py-3 mt-5">
+    <p class="mb-0">© 2026 IT-Step School. Всі права захищені.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
