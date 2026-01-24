@@ -39,6 +39,7 @@ public class HomeController : Microsoft.AspNetCore.Mvc.Controller
                 "Available",
                 true
             ),
+            
             new Ticket(
                 2,
                 "Кіно: Dune Part II",
@@ -125,9 +126,7 @@ public class HomeController : Microsoft.AspNetCore.Mvc.Controller
         return $"User name: {username} Pass: {password} Age: {age} Comment: {comment} Grant = {isgrant} " +
                $"Color: {color}";
     }
-
     
-
     [HttpGet]
     public IActionResult Tickets()
     {

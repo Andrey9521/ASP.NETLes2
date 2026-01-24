@@ -12,6 +12,7 @@ namespace ASP.NETLes2.ViewModels
         
         public IEnumerable<Ticket> Tickets { get; set; } = new List<Ticket>();
 
+        
     }
 
 }
