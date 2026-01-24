@@ -1,6 +1,5 @@
 ﻿using ASP.NETLes2.Models;
 using Microsoft.AspNetCore.Mvc;
-using ASP.NETLes2.Models;
 using ASP.NETLes2.ViewModels;
 
 namespace ASP.NETLes2.Controller;
@@ -10,7 +9,7 @@ public class HomeController : Microsoft.AspNetCore.Mvc.Controller
     
     List<Person> people;
     List<Company> companies;
-
+    List<Ticket> tickets;
     public HomeController()
     {
         Company microsoft = new Company(1, "Microsoft", "USA");
@@ -28,6 +27,60 @@ public class HomeController : Microsoft.AspNetCore.Mvc.Controller
             new Person(6, "Cen", 25, google),
             new Person(7, "MAri", 24, jetbrains),
         };
+        tickets = new List<Ticket>
+        {
+            new Ticket(
+                1,
+                "Концерт Imagine Dragons",
+                "Квиток на вечірній концерт у Києві",
+                750,
+                DateTime.Now,
+                DateTime.Now.AddDays(30),
+                "Available",
+                true
+            ),
+            new Ticket(
+                2,
+                "Кіно: Dune Part II",
+                "Прем’єра фільму у Multiplex",
+                180,
+                DateTime.Now,
+                DateTime.Now.AddDays(7),
+                "Available",
+                true
+            ),
+            new Ticket(
+                3,
+                "Театр: Лісова пісня",
+                "Класична постановка у Львівському театрі",
+                320,
+                DateTime.Now,
+                DateTime.Now.AddMonths(1),
+                "Available",
+                true
+            ),
+            new Ticket(
+                4,
+                "Apple Workshop",
+                "Навчальний семінар з технікою Apple",
+                500,
+                DateTime.Now,
+                DateTime.Now.AddDays(14),
+                "Available",
+                true
+            ),
+            new Ticket(
+                5,
+                "Музей науки",
+                "Вхідний квиток на інтерактивну виставку",
+                100,
+                DateTime.Now,
+                DateTime.Now.AddDays(60),
+                "Available",
+                true
+            )
+        };
+        
     }
 
     public IActionResult PageModel(int? companyId)
@@ -71,6 +124,14 @@ public class HomeController : Microsoft.AspNetCore.Mvc.Controller
     {
         return $"User name: {username} Pass: {password} Age: {age} Comment: {comment} Grant = {isgrant} " +
                $"Color: {color}";
+    }
+
+    
+
+    [HttpGet]
+    public IActionResult Tickets()
+    {
+        return View(tickets);
     }
 
 

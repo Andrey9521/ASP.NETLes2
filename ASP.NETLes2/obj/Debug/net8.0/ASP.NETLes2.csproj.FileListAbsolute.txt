@@ -25,3 +25,4 @@ D:\Save program IT\C#\ASP.NETLes2\ASP.NETLes2\obj\Debug\net8.0\ASP.NETLes2.genru
 D:\Save program IT\C#\ASP.NETLes2\ASP.NETLes2\obj\Debug\net8.0\ref\ASP.NETLes2.dll
 D:\Save program IT\C#\ASP.NETLes2\ASP.NETLes2\obj\Debug\net8.0\ASP.NETLes2.RazorAssemblyInfo.cache
 D:\Save program IT\C#\ASP.NETLes2\ASP.NETLes2\obj\Debug\net8.0\ASP.NETLes2.RazorAssemblyInfo.cs
+D:\Save program IT\C#\ASP.NETLes2\ASP.NETLes2\obj\Debug\net8.0\ASP.NETLes2.sourcelink.json
